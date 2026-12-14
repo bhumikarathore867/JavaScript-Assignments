@@ -31,7 +31,6 @@ body {
     margin: 30px auto;
 }
 
-/* Header */
 .header {
     position: relative;
     overflow: hidden;
@@ -69,7 +68,6 @@ body {
     font-size: 15px;
 }
 
-/* Main Layout */
 .layout {
     display: grid;
     grid-template-columns: 320px minmax(0, 1fr);
@@ -85,7 +83,6 @@ body {
     box-shadow: 0 8px 26px rgba(15,23,42,.045);
 }
 
-/* Sidebar */
 .sidebar {
     padding: 20px;
 }
@@ -166,7 +163,6 @@ body {
     line-height: 1;
 }
 
-/* Preview Section */
 .preview {
     overflow: hidden;
 }
@@ -211,7 +207,6 @@ body {
     background: #5b21b6;
 }
 
-/* Iframe */
 iframe {
     display: block;
     width: 100%;
@@ -220,7 +215,6 @@ iframe {
     background: #fff;
 }
 
-/* Placeholder */
 .placeholder {
     height: 720px;
     display: grid;
@@ -238,7 +232,6 @@ iframe {
     font-size: 21px;
 }
 
-/* Footer */
 .footer {
     color: #94a3b8;
     font-size: 12px;
@@ -246,7 +239,6 @@ iframe {
     padding: 24px 0;
 }
 
-/* Tablet Responsive */
 @media(max-width:900px) {
     .layout {
         grid-template-columns: 1fr;
@@ -262,7 +254,6 @@ iframe {
     }
 }
 
-/* Mobile Responsive */
 @media(max-width:560px) {
     .page {
         width: calc(100% - 22px);
@@ -299,11 +290,9 @@ iframe {
     }
 }
 
-/* Make the HTML hidden attribute work even when elements have display styles */
 [hidden] {
     display: none !important;
 }
-
 </style>
 </head>
 
@@ -311,173 +300,168 @@ iframe {
 
 <main class="page">
 
-    <header class="header">
-        <h1>JavaScript Assignments</h1>
-        <p>All 13 practical assignments in one place. Select an assignment to view it below.</p>
-    </header>
+<header class="header">
+    <h1>JavaScript Assignments</h1>
+    <p>All 13 practical assignments in one place. Select an assignment to view it below.</p>
+</header>
 
-    <div class="layout">
+<div class="layout">
 
-        <!-- Assignment Sidebar -->
-        <aside class="sidebar">
+<aside class="sidebar">
+    <h2>Assignment List</h2>
+    <p class="sub">Choose any assignment</p>
 
-            <h2>Assignment List</h2>
-            <p class="sub">Choose any assignment</p>
+    <div class="assignment-list">
 
-            <div class="assignment-list">
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS1.html"
+            data-title="Assignment 1 - Leap Year">
+            <span class="assignment-number">01</span>
+            <span class="assignment-name">Leap Year</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS1.html"
-                    data-title="Assignment 1 - Leap Year">
-                    <span class="assignment-number">01</span>
-                    <span class="assignment-name">Leap Year</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS2.html"
+            data-title="Assignment 2 - Armstrong Number">
+            <span class="assignment-number">02</span>
+            <span class="assignment-name">Armstrong Number</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS2.html"
-                    data-title="Assignment 2 - Armstrong Number">
-                    <span class="assignment-number">02</span>
-                    <span class="assignment-name">Armstrong Number</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS3.html"
+            data-title="Assignment 3 - Chess Board">
+            <span class="assignment-number">03</span>
+            <span class="assignment-name">Chess Board</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS3.html"
-                    data-title="Assignment 3 -Chess Board ">
-                    <span class="assignment-number">03</span>
-                    <span class="assignment-name">Chess Board</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS4.html"
+            data-title="Assignment 4 - Array Data in Table">
+            <span class="assignment-number">04</span>
+            <span class="assignment-name">Array Data in Table</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS4.html"
-                    data-title="Assignment 4 - Array Data in Table">
-                    <span class="assignment-number">04</span>
-                    <span class="assignment-name">Array Data in Table</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS5.html"
+            data-title="Assignment 5 - Minimum and Maximum">
+            <span class="assignment-number">05</span>
+            <span class="assignment-name">Minimum and Maximum</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS5.html"
-                    data-title="Assignment 5 - Minimum and Maximum">
-                    <span class="assignment-number">05</span>
-                    <span class="assignment-name">Minimum and Maximum</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS6.html"
+            data-title="Assignment 6 - Alphabetical Sort">
+            <span class="assignment-number">06</span>
+            <span class="assignment-name">Alphabetical Sort</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS6.html"
-                    data-title="Assignment 6 - Alphabetical Sort">
-                    <span class="assignment-number">06</span>
-                    <span class="assignment-name">Alphabetical Sort</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS7.html"
+            data-title="Assignment 7 - Password Strength">
+            <span class="assignment-number">07</span>
+            <span class="assignment-name">Password Strength</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS7.html"
-                    data-title="Assignment 7 - Password Strength">
-                    <span class="assignment-number">07</span>
-                    <span class="assignment-name">Password Strength</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS8.html"
+            data-title="Assignment 8 - Dynamic Style Form">
+            <span class="assignment-number">08</span>
+            <span class="assignment-name">Dynamic Style Form</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS8.html"
-                    data-title="Assignment 8 - Dynamic Style Form">
-                    <span class="assignment-number">08</span>
-                    <span class="assignment-name">Dynamic Style Form</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS9.html"
+            data-title="Assignment 9 - Student Details">
+            <span class="assignment-number">09</span>
+            <span class="assignment-name">Student Details</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS9.html"
-                    data-title="Assignment 9 - Student Details">
-                    <span class="assignment-number">09</span>
-                    <span class="assignment-name">Student Details</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS10.html"
+            data-title="Assignment 10 - String Combinations">
+            <span class="assignment-number">10</span>
+            <span class="assignment-name">String Combinations</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS10.html"
-                    data-title="Assignment 10 - String Combinations">
-                    <span class="assignment-number">10</span>
-                    <span class="assignment-name">String Combinations</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS11.html"
+            data-title="Assignment 11 - Dynamic Navigation Bar">
+            <span class="assignment-number">11</span>
+            <span class="assignment-name">Dynamic Navigation Bar</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS11.html"
-                    data-title="Assignment 11 - Dynamic Navigation Bar">
-                    <span class="assignment-number">11</span>
-                    <span class="assignment-name">Dynamic Navigation Bar</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS12.html"
+            data-title="Assignment 12 - Mouse Events on Images">
+            <span class="assignment-number">12</span>
+            <span class="assignment-name">Mouse Events on Images</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS12.html"
-                    data-title="Assignment 12 - Mouse Events on Images">
-                    <span class="assignment-number">12</span>
-                    <span class="assignment-name">Mouse Events on Images</span>
-                    <span class="arrow">›</span>
-                </button>
+        <button class="assignment-link" type="button"
+            data-src="assignments/ASS13.html"
+            data-title="Assignment 13 - Number Pattern">
+            <span class="assignment-number">13</span>
+            <span class="assignment-name">Number Pattern</span>
+            <span class="arrow">›</span>
+        </button>
 
-                <button class="assignment-link" type="button"
-                    data-src="ASS13.html"
-                    data-title="Assignment 13 - Number Pattern">
-                    <span class="assignment-number">13</span>
-                    <span class="assignment-name">Number Pattern</span>
-                    <span class="arrow">›</span>
-                </button>
+    </div>
+</aside>
 
-            </div>
-        </aside>
+<section class="preview" aria-label="Assignment preview">
 
-        <!-- Assignment Preview -->
-        <section class="preview" aria-label="Assignment preview">
+    <div class="preview-top">
+        <div class="preview-title">
+            <h2 id="current-title">Assignment Preview</h2>
+            <p id="current-subtitle">
+                Select an assignment from the list
+            </p>
+        </div>
 
-            <div class="preview-top">
+        <a class="open-new"
+           id="open-new"
+           href="#"
+           target="_blank"
+           rel="noopener"
+           hidden>
+            Open in new tab ↗
+        </a>
+    </div>
 
-                <div class="preview-title">
-                    <h2 id="current-title">Assignment Preview</h2>
-                    <p id="current-subtitle">
-                        Select an assignment from the list
-                    </p>
-                </div>
+    <div id="frame-area">
 
-                <a class="open-new"
-                   id="open-new"
-                   href="#"
-                   target="_blank"
-                   rel="noopener"
-                   hidden>
-                    Open in new tab ↗
-                </a>
+        <div class="placeholder" id="placeholder">
+            <strong>Your assignment will appear here</strong>
+            <span>Click any item from the Assignment List.</span>
+        </div>
 
-            </div>
-
-            <div id="frame-area">
-
-                <div class="placeholder" id="placeholder">
-                    <strong>Your assignment will appear here</strong>
-                    <span>Click any item from the Assignment List.</span>
-                </div>
-
-                <iframe
-                    id="assignment-frame"
-                    title="Assignment preview"
-                    hidden>
-                </iframe>
-
-            </div>
-
-        </section>
+        <iframe
+            id="assignment-frame"
+            title="Assignment preview"
+            hidden>
+        </iframe>
 
     </div>
 
-    <footer class="footer">
-        JavaScript Practical Assignments · 13 Assignments
-    </footer>
+</section>
+
+</div>
+
+<footer class="footer">
+    JavaScript Practical Assignments · 13 Assignments
+</footer>
 
 </main>
 
@@ -491,39 +475,32 @@ const openNew = document.getElementById('open-new');
 const placeholder = document.getElementById('placeholder');
 
 buttons.forEach(button => {
-
     button.addEventListener('click', () => {
 
         const src = button.dataset.src;
 
-        // Remove previous active selection
         buttons.forEach(item => {
             item.classList.remove('active');
         });
 
-        // Highlight selected assignment
         button.classList.add('active');
 
-        // Update preview title
         title.textContent = button.dataset.title;
         subtitle.textContent = 'Assignment preview';
 
-        // Load assignment in iframe
+        // Load assignment from the assignments folder
         frame.src = src;
         frame.hidden = false;
 
-        // Hide placeholder
         placeholder.hidden = true;
 
-        // Update open in new tab link
+        // Open selected assignment in a new tab
         openNew.href = src;
         openNew.hidden = false;
-
     });
-
 });
 
-// Automatically show the first assignment when the page opens
+// Automatically show the first assignment
 if (buttons.length > 0) {
     buttons[0].click();
 }
